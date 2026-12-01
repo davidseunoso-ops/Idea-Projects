@@ -1,6 +1,6 @@
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Assertions;
-import java.util.NoSuchElementException;
+
+import static org.junit.jupiter.api.Assertions.*;
 
 public class QueueTest {
 
@@ -8,85 +8,82 @@ public class QueueTest {
     public void testThatQueueIsEmptyWhenCreated() {
         Queue queue = new Queue();
 
-        Assertions.assertEquals(0, queue.size);
-        Assertions.assertTrue(queue.numbers.isEmpty());
-
-    }
-    @Test
-    public void testThatQueueCanAddAnElement() {
-        Queue queue = new Queue();
-
-        queue.add(10);
-        Assertions.assertEquals(10, queue.numbers.getFirst());
+        assertTrue(queue.isEmpty());
     }
 
     @Test
-    public void testThatAddIncreasesSize() {
+    public void testThatElementCanBeAddedToQueue() {
         Queue queue = new Queue();
 
-        queue.add(10);
-        Assertions.assertEquals(1, queue.size);
+        queue.enqueue(10);
+
+        assertEquals(1, queue.size());
     }
 
     @Test
-    public void testThatOfferAddsAnElement() {
+    public void testThatMultipleElementsCanBeAdded() {
         Queue queue = new Queue();
 
-        queue.offer(20);
-        Assertions.assertEquals(20, queue.numbers.getFirst());
+        queue.enqueue(10);
+        queue.enqueue(20);
+        queue.enqueue(30);
+
+        assertEquals(3, queue.size());
     }
 
     @Test
-    public void testThatOfferIncreasesSize() {
+    public void testThatDequeueRemovesFirstElement() {
         Queue queue = new Queue();
 
-        queue.offer(20);
-        Assertions.assertEquals(1, queue.size);
+        queue.enqueue(10);
+        queue.enqueue(20);
+        queue.enqueue(30);
+
+        int removedElement = queue.dequeue();
+
+        assertEquals(10, removedElement);
+        assertEquals(2, queue.size());
     }
 
     @Test
-    public void testThatOfferReturnsTrue() {
+    public void testThatPeekReturnsFirstElement() {
         Queue queue = new Queue();
 
-        boolean result = queue.offer(30);
-        Assertions.assertTrue(result);
+        queue.enqueue(10);
+        queue.enqueue(20);
+
+        assertEquals(10, queue.peek());
+        assertEquals(2, queue.size());
     }
 
     @Test
-    public void testThatRemoveCanRemoveFirstElement() {
+    public void testThatQueueIsEmptyAfterRemovingAllElements() {
         Queue queue = new Queue();
-        queue.add(10);
-        queue.add(20);
-        queue.add(30);
 
-        int number = queue.remove();
+        queue.enqueue(10);
+        queue.enqueue(20);
 
-        Assertions.assertEquals(10, number);
-        Assertions.assertEquals(2, queue.size);
-        Assertions.assertEquals(20, queue.numbers.getFirst());
+        queue.dequeue();
+        queue.dequeue();
+
+        assertTrue(queue.isEmpty());
     }
 
     @Test
-    public void testThatRemoveThrowsExceptionWhenQueueIsEmpty() {
+    public void testThatDequeueThrowsExceptionWhenQueueIsEmpty() {
         Queue queue = new Queue();
 
-        Assertions.assertThrows(NoSuchElementException.class, () -> queue.remove());
+        assertThrows(IllegalStateException.class, () -> {
+            queue.dequeue();
+        });
     }
 
     @Test
-    public void testThatElementReturnsTheFirstElement() {
-        Queue queue = new Queue();
-        queue.add(10);
-        queue.add(20);
-        queue.add(30);
-
-        Assertions.assertEquals(10, queue.element());
-    }
-
-    @Test
-    public void testThatElementThrowsExceptionWhenQueueIsEmpty() {
+    public void testThatPeekThrowsExceptionWhenQueueIsEmpty() {
         Queue queue = new Queue();
 
-        Assertions.assertThrows(NoSuchElementException.class, () -> queue.element());
+        assertThrows(IllegalStateException.class, () -> {
+            queue.peek();
+        });
     }
 }

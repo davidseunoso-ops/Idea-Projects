@@ -1,47 +1,34 @@
 import java.util.ArrayList;
-import java.util.EmptyStackException;
 
 public class Stack {
-    ArrayList<Integer> numbers = new ArrayList<>();
-    int size = 0;
 
-    public int push(int number) {
-        numbers.add(number);
-        size++;
-        return number;
+    private ArrayList<Integer> elements = new ArrayList<>();
+
+    public void push(int element) {
+        elements.add(element);
     }
 
     public int pop() {
-        if (size == 0) {
-            throw new EmptyStackException();
+        if (isEmpty()) {
+            throw new IllegalStateException("Stack is empty");
         }
-        int number = numbers.getLast();
-        numbers.remove(size - 1);
-        size--;
-        return number;
+
+        return elements.remove(elements.size() - 1);
     }
 
     public int peek() {
-        if (size == 0) {
-            throw new EmptyStackException();
+        if (isEmpty()) {
+            throw new IllegalStateException("Stack is empty");
         }
-        return numbers.getLast();
+
+        return elements.get(elements.size() - 1);
     }
 
-    public boolean empty() {
-        return size == 0;
+    public boolean isEmpty() {
+        return elements.isEmpty();
     }
 
     public int size() {
-        return size;
-    }
-
-    public int search(int number) {
-        for (int index = numbers.size() - 1; index >= 0; index--) {
-            if (numbers.get(index) == number) {
-                return numbers.size() - index;
-            }
-        }
-        return -1;
+        return elements.size();
     }
 }
