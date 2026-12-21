@@ -1,62 +1,64 @@
+
 import NewBank.Account;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-public class BankAccountTest {
+public class AccountTest {
 
     @Test
     public void testThatTheAccountWasCreated() {
         Account account = new Account();
+
         Assertions.assertEquals(0, account.getBalance());
     }
 
     @Test
     public void testThatMoneyCanBeDepositedToTheAccount() {
         Account account = new Account();
-        Assertions.assertEquals(0, account.getBalance());
 
-        account.deposit(10_000);
-        Assertions.assertEquals(10_000, account.getBalance());
+        account.deposit(10000);
+
+        Assertions.assertEquals(10000, account.getBalance());
     }
 
     @Test
     public void testThatMoneyCanBeDepositedMultipleTimes() {
         Account account = new Account();
 
-        account.deposit(5_000);
-        account.deposit(10_000);
-        account.deposit(15_000);
+        account.deposit(5000);
+        account.deposit(10000);
+        account.deposit(15000);
 
-        Assertions.assertEquals(30_000, account.getBalance());
+        Assertions.assertEquals(30000, account.getBalance());
     }
 
     @Test
     public void testThatMoneyCanBeWithdrawnFromTheAccount() {
         Account account = new Account();
 
-        account.deposit(10_000);
-        account.withdraw(5_000);
+        account.deposit(10000);
+        account.withdraw(5000);
 
-        Assertions.assertEquals(5_000, account.getBalance());
+        Assertions.assertEquals(5000, account.getBalance());
     }
 
     @Test
     public void testThatMoneyCanBeWithdrawnMultipleTimes() {
         Account account = new Account();
 
-        account.deposit(20_000);
-        account.withdraw(5_000);
-        account.withdraw(5_000);
+        account.deposit(20000);
+        account.withdraw(5000);
+        account.withdraw(5000);
 
-        Assertions.assertEquals(10_000, account.getBalance());
+        Assertions.assertEquals(10000, account.getBalance());
     }
 
     @Test
     public void testThatTheEntireBalanceCanBeWithdrawn() {
         Account account = new Account();
 
-        account.deposit(10_000);
-        account.withdraw(10_000);
+        account.deposit(10000);
+        account.withdraw(10000);
 
         Assertions.assertEquals(0, account.getBalance());
     }
@@ -74,32 +76,32 @@ public class BankAccountTest {
     public void testThatBalanceRemainsTheSameWhenZeroIsWithdrawn() {
         Account account = new Account();
 
-        account.deposit(10_000);
+        account.deposit(10000);
         account.withdraw(0);
 
-        Assertions.assertEquals(10_000, account.getBalance());
+        Assertions.assertEquals(10000, account.getBalance());
     }
 
     @Test
     public void testThatBalanceIsCorrectAfterMultipleTransactions() {
         Account account = new Account();
 
-        account.deposit(50_000);
-        account.withdraw(10_000);
-        account.deposit(20_000);
-        account.withdraw(5_000);
+        account.deposit(50000);
+        account.withdraw(10000);
+        account.deposit(20000);
+        account.withdraw(5000);
 
-        Assertions.assertEquals(55_000, account.getBalance());
+        Assertions.assertEquals(55000, account.getBalance());
     }
 
     @Test
-    public void testThatAccountBalanceDoesNotBecomeNegativeWhenMoreThanTheBalanceIsWithdrawn() {
+    public void testThatAccountBalanceDoesNotBecomeNegative() {
         Account account = new Account();
 
-        account.deposit(10_000);
-        account.withdraw(15_000);
+        account.deposit(10000);
+        account.withdraw(15000);
 
-        Assertions.assertEquals(10_000, account.getBalance());
+        Assertions.assertEquals(10000, account.getBalance());
     }
 
     @Test
@@ -158,5 +160,31 @@ public class BankAccountTest {
 
         Assertions.assertEquals("1234", account.getPin());
     }
-}
 
+    @Test
+    public void testThatNegativeAmountCannotBeDeposited() {
+        Account account = new Account();
+
+        Assertions.assertThrows(IllegalArgumentException.class, () -> {
+            account.deposit(-5000);
+        });
+    }
+
+    @Test
+    public void testThatNegativeAmountCannotBeWithdrawn() {
+        Account account = new Account();
+
+        Assertions.assertThrows(IllegalArgumentException.class, () -> {
+            account.withdraw(-5000);
+        });
+    }
+
+    @Test
+    public void testThatInvalidPinCannotBeSet() {
+        Account account = new Account();
+
+        Assertions.assertThrows(IllegalArgumentException.class, () -> {
+            account.setPin("12");
+        });
+    }
+}
