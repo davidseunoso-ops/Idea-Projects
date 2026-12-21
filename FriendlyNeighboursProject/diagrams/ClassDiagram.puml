@@ -1,0 +1,60 @@
+@startuml
+
+class User {
+    - int userId
+    - String name
+    - String email
+    - String password
+    + login()
+    + logout()
+}
+
+class Administrator {
+    + addNeighbour()
+    + updateNeighbour()
+    + createMonthlyBill()
+    + confirmPayment()
+    + rejectPayment()
+    + viewAllBalances()
+}
+
+class Neighbour {
+    - String address
+    - String phoneNumber
+    + viewMyBills()
+    + submitPayment()
+    + viewPaymentHistory()
+}
+
+class MonthlyBill {
+    - int billId
+    - String month
+    - double amount
+    - double balance
+    - String status
+    - Date dueDate
+    + calculateBill()
+    + viewBill()
+    + updateBalance()
+}
+
+class Payment {
+    - int paymentId
+    - double amount
+    - Date paymentDate
+    - String referenceNumber
+    - String status
+    + submitPayment()
+    + confirmPayment()
+    + rejectPayment()
+}
+
+Administrator --> User
+Neighbour --> User
+Neighbour --> Administrator
+Neighbour --> MonthlyBill
+Neighbour --> Payment
+MonthlyBill --> Payment
+Administrator --> Payment
+
+@enduml

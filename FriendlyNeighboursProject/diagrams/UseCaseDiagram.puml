@@ -1,0 +1,36 @@
+@startuml
+
+left to right direction
+
+actor Administrator
+actor Neighbours
+
+rectangle "FRIENDLY NEIGHBOURS" {
+
+    (ADD NEIGHBOUR) as AddNeighbour
+    (UPDATE NEIGHBOUR) as UpdateNeighbour
+    (CONFIRM PAYMENT) as ConfirmPayment
+    (REJECT PAYMENT) as RejectPayment
+    (VIEW ALL BALANCES) as ViewAllBalances
+    (LOG IN) as Login
+    (CREATE MONTHLY BILL) as CreateMonthlyBill
+    (VIEW PAYMENT HISTORY) as ViewPaymentHistory
+    (VIEW MY BILLS) as ViewMyBills
+    (SUBMIT PAYMENT) as SubmitPayment
+
+}
+
+Administrator --> AddNeighbour
+Administrator --> UpdateNeighbour
+Administrator --> ConfirmPayment
+Administrator --> RejectPayment
+Administrator --> ViewAllBalances
+Administrator --> Login
+
+Neighbours --> Login
+Neighbours --> CreateMonthlyBill
+Neighbours --> ViewPaymentHistory
+Neighbours --> ViewMyBills
+Neighbours --> SubmitPayment
+
+@enduml

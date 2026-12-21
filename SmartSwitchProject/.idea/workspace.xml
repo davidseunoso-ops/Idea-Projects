@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e5d175b-11c2-454b-a6bd-0fb02586e96b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Bank/src/BankService/BankApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Bank/src/NewBank/Bank.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ArrayList Task/src/StudentList.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ArrayList Task/src/MyArrayList.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ArrayList Task/test/StudentListTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ArrayList Task/test/MyArrayListTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Bank Account/src/Account.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Bank Account/src/NewBank/Account.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../LinkedList Task/test/NodeTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../LinkedList Task/test/MyLinkedListTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Queue Task/src/Queue.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Queue Task/src/Queue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Queue Task/test/QueueTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Queue Task/test/QueueTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Set Task/src/StudentSet.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Set Task/src/MySet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Set Task/test/StudentSetTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Set Task/test/MySetTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Stack Task/src/Stack.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Stack Task/src/Stack.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Stack Task/test/StackTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Stack Task/test/StackTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.543367431263029" />
+      <entry key="MS500" value="1.885153764579545" />
+      <entry key="S2" value="1.969961910341735" />
+      <entry key="S5" value="1.9878747268266257" />
+      <entry key="S10" value="1.9941071498794494" />
+      <entry key="S30" value="2.193561481008721" />
+      <entry key="S60" value="3.2036136863334317" />
+      <entry key="M2" value="5.270178230981042" />
+      <entry key="M5" value="10.18029333432612" />
+      <entry key="M10" value="21.263424332670084" />
+      <entry key="M15" value="33.91879438653411" />
+      <entry key="M30" value="67.46834764514581" />
+      <entry key="H1" value="109.05126574281883" />
+      <entry key="H2" value="145.58439575140207" />
+      <entry key="H4" value="170.62146415309988" />
+      <entry key="D1" value="196.25413937517806" />
+      <entry key="W1" value="201.16538738728013" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.661041316990939E-248" />
+      <entry key="S5" value="2.6207446914020912E-99" />
+      <entry key="S10" value="9.294996133341284E-50" />
+      <entry key="S30" value="1.1488759557442725E-16" />
+      <entry key="S60" value="2.3052816605479697E-8" />
+      <entry key="M2" value="3.453974809165817E-4" />
+      <entry key="M5" value="0.14422446849109827" />
+      <entry key="M10" value="1.3861897098697784" />
+      <entry key="M15" value="3.2263229532644577" />
+      <entry key="M30" value="8.571573213478393" />
+      <entry key="H1" value="15.448475446428704" />
+      <entry key="H2" value="21.551812845723" />
+      <entry key="H4" value="25.74423552304037" />
+      <entry key="D1" value="30.037725337545897" />
+      <entry key="W1" value="30.860231944769644" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6427463083184115" />
+      <entry key="MS500" value="1.418351235742905" />
+      <entry key="S2" value="1.8218073651740037" />
+      <entry key="S5" value="1.9255621359299242" />
+      <entry key="S10" value="1.9624040267579126" />
+      <entry key="S30" value="2.176839318073196" />
+      <entry key="S60" value="3.178572048279907" />
+      <entry key="M2" value="5.240549194595772" />
+      <entry key="M5" value="10.294977395461041" />
+      <entry key="M10" value="22.61035362547984" />
+      <entry key="M15" value="37.09721384155505" />
+      <entry key="M30" value="75.98351085157309" />
+      <entry key="H1" value="124.45013034616366" />
+      <entry key="H2" value="167.10184051427524" />
+      <entry key="H4" value="196.34522669403177" />
+      <entry key="D1" value="226.28789097997972" />
+      <entry key="W1" value="232.02503628606988" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MpGSnTrkpSeazO16iFj5TUhXqE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.MainApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.SmartButtonTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmartButtonTest.testThatDevice_IsOffWhenCreated.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmartButtonTest.testThatTheFirstClickOfTheDevice_ChangesTheDeviceStateToAutoOff.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmartButtonTest.testThatTheFourthClickOfTheDevice_ChangesTheDeviceToAutoOff.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmartButtonTest.testThatTheSecondClickOfTheDevice_ChangesTheDeviceToOn.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmartButtonTest.testThatTheThirdClickOfTheDevice_ChangesTheDeviceToAutoOn.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/semicolon/IdeaProjects/SmartSwitchProject/src/Main.java&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.SmartButtonTest">
+    <configuration name="SmartButtonTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SmartSwitchProject" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="SmartButtonTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SmartButtonTest.testThatTheFirstClickOfTheDevice_ChangesTheDeviceStateToAutoOff" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SmartSwitchProject" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="SmartButtonTest" />
+      <option name="METHOD_NAME" value="testThatTheFirstClickOfTheDevice_ChangesTheDeviceStateToAutoOff" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SmartButtonTest.testThatTheFourthClickOfTheDevice_ChangesTheDeviceToAutoOff" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SmartSwitchProject" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="SmartButtonTest" />
+      <option name="METHOD_NAME" value="testThatTheFourthClickOfTheDevice_ChangesTheDeviceToAutoOff" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SmartButtonTest.testThatTheSecondClickOfTheDevice_ChangesTheDeviceToOn" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SmartSwitchProject" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="SmartButtonTest" />
+      <option name="METHOD_NAME" value="testThatTheSecondClickOfTheDevice_ChangesTheDeviceToOn" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SmartButtonTest.testThatTheThirdClickOfTheDevice_ChangesTheDeviceToAutoOn" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SmartSwitchProject" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="SmartButtonTest" />
+      <option name="METHOD_NAME" value="testThatTheThirdClickOfTheDevice_ChangesTheDeviceToAutoOn" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.SmartButtonTest" />
+        <item itemvalue="JUnit.SmartButtonTest.testThatTheFourthClickOfTheDevice_ChangesTheDeviceToAutoOff" />
+        <item itemvalue="JUnit.SmartButtonTest.testThatTheThirdClickOfTheDevice_ChangesTheDeviceToAutoOn" />
+        <item itemvalue="JUnit.SmartButtonTest.testThatTheSecondClickOfTheDevice_ChangesTheDeviceToOn" />
+        <item itemvalue="JUnit.SmartButtonTest.testThatTheFirstClickOfTheDevice_ChangesTheDeviceStateToAutoOff" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e5d175b-11c2-454b-a6bd-0fb02586e96b" name="Changes" comment="" />
+      <created>1796040099439</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796040099439</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

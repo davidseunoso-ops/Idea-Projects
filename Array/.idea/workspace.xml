@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1a09a396-e342-46fc-b2cf-61d3c525c8ea" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000724" />
+      <entry key="MS500" value="1.002355094880487" />
+      <entry key="S2" value="1.2333063666556974" />
+      <entry key="S5" value="1.9569531356451548" />
+      <entry key="S10" value="3.352962206120468" />
+      <entry key="S30" value="7.23498279864079" />
+      <entry key="S60" value="9.757947766507632" />
+      <entry key="M2" value="11.59220722070196" />
+      <entry key="M5" value="12.95576310379848" />
+      <entry key="M10" value="13.463181017097686" />
+      <entry key="M15" value="13.640565623404054" />
+      <entry key="M30" value="14.130564997352513" />
+      <entry key="H1" value="18.046313752127993" />
+      <entry key="H2" value="29.03046273269144" />
+      <entry key="H4" value="42.76830248544718" />
+      <entry key="D1" value="63.37068497040899" />
+      <entry key="W1" value="68.15814796083302" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.7923310206251866E-63" />
+      <entry key="MS500" value="3.0845611205397073E-13" />
+      <entry key="S2" value="7.452437667055831E-4" />
+      <entry key="S5" value="0.056137717178587475" />
+      <entry key="S10" value="0.24364298005704207" />
+      <entry key="S30" value="0.8665461577997348" />
+      <entry key="S60" value="1.4653316479424505" />
+      <entry key="M2" value="2.0406842056588412" />
+      <entry key="M5" value="2.5542722781662124" />
+      <entry key="M10" value="2.765063421382117" />
+      <entry key="M15" value="2.8407628849006814" />
+      <entry key="M30" value="2.954741351350322" />
+      <entry key="H1" value="3.422245583488012" />
+      <entry key="H2" value="4.645562626606443" />
+      <entry key="H4" value="6.151000111695592" />
+      <entry key="D1" value="8.390424534166753" />
+      <entry key="W1" value="8.908889444699868" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6285066872609609" />
+      <entry key="MS500" value="0.9134594155548181" />
+      <entry key="S2" value="1.2039577532601276" />
+      <entry key="S5" value="1.9370291831378044" />
+      <entry key="S10" value="3.4376516986562313" />
+      <entry key="S30" value="7.928959908566109" />
+      <entry key="S60" value="11.097408658800024" />
+      <entry key="M2" value="13.554518763957692" />
+      <entry key="M5" value="15.473776852675417" />
+      <entry key="M10" value="16.209162241244478" />
+      <entry key="M15" value="16.468381361662598" />
+      <entry key="M30" value="17.07852205462532" />
+      <entry key="H1" value="21.463955754658784" />
+      <entry key="H2" value="33.67204467862234" />
+      <entry key="H4" value="48.91626908364797" />
+      <entry key="D1" value="71.76034429728324" />
+      <entry key="W1" value="77.06691949027432" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mamh0u82RMiVN5f7tjhR5LN3Ac" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.ArrayTest.executor": "Debug",
+    "JUnit.ArrayTest.testThatTheArrayHasAFixedSize.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/semicolon/IdeaProjects/Array/src/Main.java",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="ArrayTest.testThatTheArrayHasAFixedSize" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Array" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ArrayTest" />
+      <option name="METHOD_NAME" value="testThatTheArrayHasAFixedSize" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ArrayTest.testThatTheArrayHasAFixedSize" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1a09a396-e342-46fc-b2cf-61d3c525c8ea" name="Changes" comment="" />
+      <created>1795597168528</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795597168528</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

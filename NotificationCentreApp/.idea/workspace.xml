@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="86bcdbc2-caa5-42d6-9a56-ee1c3175db19" name="Changes" comment="update" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;davidseunoso-ops&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/davidseunoso-ops/Idea-Projects.git&quot;,
+    &quot;accountId&quot;: &quot;3ae96940-f950-4917-aea3-49c1ad6cfcf1&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.082103677608942E-93" />
+      <entry key="MS500" value="3.3279501099310957E-19" />
+      <entry key="S2" value="2.4190682856068467E-5" />
+      <entry key="S5" value="0.017232911484525555" />
+      <entry key="S10" value="0.22863897659158933" />
+      <entry key="S30" value="2.264908135161483" />
+      <entry key="S60" value="5.164814379882521" />
+      <entry key="M2" value="9.489322402228751" />
+      <entry key="M5" value="16.595229227873567" />
+      <entry key="M10" value="25.979558820764485" />
+      <entry key="M15" value="36.20656284233189" />
+      <entry key="M30" value="66.72672834255194" />
+      <entry key="H1" value="124.63245509220233" />
+      <entry key="H2" value="210.1542831249699" />
+      <entry key="H4" value="295.4565416201906" />
+      <entry key="D1" value="410.7806273308445" />
+      <entry key="W1" value="436.505340904288" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000129567" />
+      <entry key="S30" value="1.0002348727019779" />
+      <entry key="S60" value="1.0153255636868523" />
+      <entry key="M2" value="1.1238772811205608" />
+      <entry key="M5" value="1.4567238961516848" />
+      <entry key="M10" value="1.823634340906688" />
+      <entry key="M15" value="2.1365122961608307" />
+      <entry key="M30" value="3.332277266664893" />
+      <entry key="H1" value="6.366071673974534" />
+      <entry key="H2" value="10.910831169287395" />
+      <entry key="H4" value="15.186365971657265" />
+      <entry key="D1" value="20.62611305681336" />
+      <entry key="W1" value="21.79684035439614" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.894268679249314E-93" />
+      <entry key="MS500" value="3.585713609970613E-19" />
+      <entry key="S2" value="2.896212006127978E-5" />
+      <entry key="S5" value="0.023121440487931914" />
+      <entry key="S10" value="0.28926658106168474" />
+      <entry key="S30" value="2.5763061603012973" />
+      <entry key="S60" value="5.681432111990044" />
+      <entry key="M2" value="10.27004373233321" />
+      <entry key="M5" value="17.857140229191966" />
+      <entry key="M10" value="27.67415392452006" />
+      <entry key="M15" value="38.235671824212126" />
+      <entry key="M30" value="69.97256747243486" />
+      <entry key="H1" value="130.9229849326934" />
+      <entry key="H2" value="221.00322338619128" />
+      <entry key="H4" value="310.59995852790996" />
+      <entry key="D1" value="431.3968897493795" />
+      <entry key="W1" value="458.30068848915084" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MrkHjZJEdieZHHGW2K4SiUmzmE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.NotificationCentreTest.executor": "Run",
+    "JUnit.NotificationTest.executor": "Run",
+    "JUnit.NotificationTest.testThatMessageInNotificationWorks.executor": "Run",
+    "JUnit.NotificationTest.testThatNotification_CanBeSentThroughEMAIL.executor": "Run",
+    "JUnit.NotificationTest.testThatNotification_CanBeSentThroughPUSH_NOTIFICATION.executor": "Run",
+    "JUnit.NotificationTest.testThatNotification_CanBeSentThroughSMS.executor": "Run",
+    "JUnit.NotificationTest.testThatNotification_StoresMessage.executor": "Run",
+    "JUnit.NotificationTest.testThatRecipientInNotificationWorks.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/semicolon/IdeaProjects/NotificationCentreApp/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.NotificationTest">
+    <configuration name="NotificationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NotificationCentreApp" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="NotificationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NotificationTest.testThatMessageInNotificationWorks" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NotificationCentreApp" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="NotificationTest" />
+      <option name="METHOD_NAME" value="testThatMessageInNotificationWorks" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NotificationTest.testThatNotification_CanBeSentThroughEMAIL" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NotificationCentreApp" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="NotificationTest" />
+      <option name="METHOD_NAME" value="testThatNotification_CanBeSentThroughEMAIL" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NotificationTest.testThatNotification_CanBeSentThroughPUSH_NOTIFICATION" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NotificationCentreApp" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="NotificationTest" />
+      <option name="METHOD_NAME" value="testThatNotification_CanBeSentThroughPUSH_NOTIFICATION" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NotificationTest.testThatNotification_StoresMessage" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NotificationCentreApp" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="NotificationTest" />
+      <option name="METHOD_NAME" value="testThatNotification_StoresMessage" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.NotificationTest" />
+        <item itemvalue="JUnit.NotificationTest.testThatNotification_StoresMessage" />
+        <item itemvalue="JUnit.NotificationTest.testThatNotification_CanBeSentThroughPUSH_NOTIFICATION" />
+        <item itemvalue="JUnit.NotificationTest.testThatNotification_CanBeSentThroughEMAIL" />
+        <item itemvalue="JUnit.NotificationTest.testThatMessageInNotificationWorks" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="86bcdbc2-caa5-42d6-9a56-ee1c3175db19" name="Changes" comment="" />
+      <created>1796115989614</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796115989614</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="update" />
+    <option name="LAST_COMMIT_MESSAGE" value="update" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/NotificationCentreApp$NotificationTest.ic" NAME="NotificationTest Coverage Results" MODIFIED="1796133196017" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
