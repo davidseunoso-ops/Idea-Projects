@@ -4,7 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8bfbf3ad-fb3a-40ba-9653-64831e08291c" name="Changes" comment="" />
+    <list default="true" id="8bfbf3ad-fb3a-40ba-9653-64831e08291c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Bank Account/out/test/Bank Account/BankAccountTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ContactManagementSystem/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ContactManagementSystem/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../FriendlyNeighboursProject/test/FriendlyNeighboursTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MultiDestinationAirlineReservationSystem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/MultiDestinationAirlineReservationSystem.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,25 +19,28 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/MultiDestinationAirlineReservationSystem.java" root0="SKIP_INSPECTION" />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000033304" />
-      <entry key="S10" value="1.0000024241936074" />
-      <entry key="S30" value="1.020991333441696" />
-      <entry key="S60" value="1.2044818252526968" />
-      <entry key="M2" value="1.6391775259895676" />
-      <entry key="M5" value="2.2671077323019175" />
-      <entry key="M10" value="2.591889521376811" />
-      <entry key="M15" value="2.7177105474371244" />
-      <entry key="M30" value="2.8534847037641535" />
-      <entry key="H1" value="2.925348075886381" />
-      <entry key="H2" value="2.9623187973834653" />
-      <entry key="H4" value="2.981069740629035" />
-      <entry key="D1" value="2.996832431634609" />
-      <entry key="W1" value="2.999547182543929" />
+      <entry key="MS100" value="1.0856641743395472" />
+      <entry key="MS500" value="1.9239755727061296" />
+      <entry key="S2" value="2.632982472931447" />
+      <entry key="S5" value="2.8427523426652694" />
+      <entry key="S10" value="2.919513326542031" />
+      <entry key="S30" value="2.9769356527718713" />
+      <entry key="S60" value="3.1455950077027826" />
+      <entry key="M2" value="4.048215680878278" />
+      <entry key="M5" value="6.470569965454546" />
+      <entry key="M10" value="8.244710089796037" />
+      <entry key="M15" value="9.030663682262082" />
+      <entry key="M30" value="9.941938559649001" />
+      <entry key="H1" value="10.45113369508721" />
+      <entry key="H2" value="10.720408013864485" />
+      <entry key="H4" value="10.858888369883077" />
+      <entry key="D1" value="10.976296421817647" />
+      <entry key="W1" value="10.996609214996818" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -53,54 +62,67 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7900413118633771" />
-      <entry key="MS500" value="0.9539595505475581" />
-      <entry key="S2" value="0.9882856515007326" />
-      <entry key="S5" value="0.9952976898174737" />
-      <entry key="S10" value="0.9976484952386474" />
-      <entry key="S30" value="1.0201955656416" />
-      <entry key="S60" value="1.20403695384279" />
-      <entry key="M2" value="1.6388988540938796" />
-      <entry key="M5" value="2.2669635515252247" />
-      <entry key="M10" value="2.5918089426625937" />
-      <entry key="M15" value="2.7176546334294156" />
-      <entry key="M30" value="2.853455561793494" />
-      <entry key="H1" value="2.9253331911654685" />
-      <entry key="H2" value="2.962311274302669" />
-      <entry key="H4" value="2.9810659586162873" />
-      <entry key="D1" value="2.996831798430657" />
-      <entry key="W1" value="2.9995470920156437" />
+      <entry key="MS100" value="0.4046643590359801" />
+      <entry key="MS500" value="1.2012127061933668" />
+      <entry key="S2" value="1.7346567605212089" />
+      <entry key="S5" value="1.8869886385561625" />
+      <entry key="S10" value="1.9422736776287814" />
+      <entry key="S30" value="1.9858026484779645" />
+      <entry key="S60" value="2.183125658592603" />
+      <entry key="M2" value="3.233560645194578" />
+      <entry key="M5" value="5.978726654448136" />
+      <entry key="M10" value="7.957393770972223" />
+      <entry key="M15" value="8.8284980034322" />
+      <entry key="M30" value="9.835137003395872" />
+      <entry key="H1" value="10.396221201420165" />
+      <entry key="H2" value="10.692563068035268" />
+      <entry key="H4" value="10.84486734234398" />
+      <entry key="D1" value="10.973945777035844" />
+      <entry key="W1" value="10.996273068913345" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NST6qkYtssdgQ8QvZxEZ74KHm6" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.MultiDestinationAirlineReservationSystem.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/home/semicolon/IdeaProjects/MultiDestinationAirlineReservationSystem/src/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.MultiDestinationAirlineReservationSystem.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/semicolon/IdeaProjects/MultiDestinationAirlineReservationSystem/src/Main.java&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="MultiDestinationAirlineReservationSystem" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="MultiDestinationAirlineReservationSystem" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b4f2ce84-5f7c-41e3-9f08-e81dd94860f3" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Bank Account/test/BankAccountTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Bank Account/out/test/Bank Account/BankAccountTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../FriendlyNeighboursProject/test/FriendlyNeighboursTest.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,18 +17,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "davidseunoso-ops"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;davidseunoso-ops&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/davidseunoso-ops/Idea-Projects.git",
-    "accountId": "3ae96940-f950-4917-aea3-49c1ad6cfcf1"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/davidseunoso-ops/Idea-Projects.git&quot;,
+    &quot;accountId&quot;: &quot;3ae96940-f950-4917-aea3-49c1ad6cfcf1&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
@@ -115,6 +117,19 @@
     &quot;onboarding.tips.debug.path&quot;: &quot;/home/semicolon/IdeaProjects/ContactManagementSystem/src/Main.java&quot;
   }
 }</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="ContactManagementSystem" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="ContactManagementSystem" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

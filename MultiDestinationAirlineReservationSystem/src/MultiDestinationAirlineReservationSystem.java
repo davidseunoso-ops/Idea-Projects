@@ -279,7 +279,8 @@ public class MultiDestinationAirlineReservationSystem {
 
         for (int row = 0; row < seats[flightIndex].length; row++) {
 
-            for (int column = 0; column < 4; column++) {
+            for (int column = 0; colum
+                 n < 4; column++) {
 
                 if (seats[flightIndex][row][column] == 'O') {
 
